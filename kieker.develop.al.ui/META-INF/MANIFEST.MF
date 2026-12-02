@@ -17,7 +17,7 @@ Require-Bundle: kieker.develop.al,
  org.eclipse.compare,
  org.eclipse.xtext.builder
 Import-Package: org.apache.log4j
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Export-Package: kieker.develop.al.ui.internal,
  kieker.develop.al.ui.quickfix,
  kieker.develop.al.ui.contentassist

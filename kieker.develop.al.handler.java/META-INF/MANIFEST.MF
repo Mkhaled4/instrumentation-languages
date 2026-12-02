@@ -15,6 +15,6 @@ Require-Bundle: org.eclipse.core.runtime,
  kieker.develop.semantics,
  org.eclipse.jdt.core;bundle-version="3.12.2",
  org.eclipse.xtext.common.types.ui
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Bundle-ActivationPolicy: lazy
 Automatic-Module-Name: kieker.develop.al.handler.java

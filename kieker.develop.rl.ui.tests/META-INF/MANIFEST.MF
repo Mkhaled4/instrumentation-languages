@@ -15,7 +15,7 @@ Require-Bundle: org.xtext.example.mydsl.ui,
  org.eclipse.xtext.xbase.testing,
  org.eclipse.xtext.ui.testing,
  org.eclipse.xtext.xbase.ui.testing
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Export-Package: kieker.develop.rl.ui.tests;x-internal=true
 Import-Package: org.hamcrest.core,
  org.junit;version="4.7.0",

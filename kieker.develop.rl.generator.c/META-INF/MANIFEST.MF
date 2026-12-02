@@ -8,7 +8,7 @@ Require-Bundle: org.eclipse.core.runtime,
  kieker.develop.rl,
  org.eclipse.xtend.lib,
  kieker.develop.semantics
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Bundle-ActivationPolicy: lazy
 Export-Package: kieker.develop.rl.generator.c
 Automatic-Module-Name: kieker.develop.rl.generator.c

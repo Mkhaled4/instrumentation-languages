@@ -50,6 +50,7 @@ public class TargetsPreferenceInitializer extends AbstractPreferenceInitializer 
 
 		TargetsPreferenceInitializer.getPreferenceStore().put(TargetsPreferences.AUTHOR_NAME, TargetsPreferences.DEFAULT_AUTHOR);
 		TargetsPreferenceInitializer.getPreferenceStore().put(TargetsPreferences.VERSION_ID, TargetsPreferences.DEFAULT_VERSION);
+		TargetsPreferenceInitializer.getPreferenceStore().put(TargetsPreferences.TARGET_VERSION, TargetsPreferences.DEFAULT_VERSION);
 	}
 
 	/**

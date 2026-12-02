@@ -21,6 +21,13 @@ import org.eclipse.swt.widgets.Composite;
 import org.eclipse.ui.IWorkbench;
 import org.eclipse.ui.IWorkbenchPreferencePage;
 import org.eclipse.ui.preferences.ScopedPreferenceStore;
+import org.eclipse.core.resources.IncrementalProjectBuilder;
+import org.eclipse.core.resources.ResourcesPlugin;
+import org.eclipse.core.resources.WorkspaceJob;
+import org.eclipse.core.runtime.CoreException;
+import org.eclipse.core.runtime.IProgressMonitor;
+import org.eclipse.core.runtime.IStatus;
+import org.eclipse.core.runtime.Status;
 
 import kieker.develop.rl.preferences.TargetsPreferences;
 
@@ -68,6 +75,23 @@ public class TargetsPreferencePage extends AbstractFieldEditorOverlayPage implem
 	 * @param workbench the workbench
 	 */
 	public void init(final IWorkbench workbench) {
+	}
+
+	@Override
+	public boolean performOk() {
+		final boolean ok = super.performOk();
+		if (ok) {
+			final WorkspaceJob job = new WorkspaceJob("Regenerating IRL records") {
+				@Override
+				public IStatus runInWorkspace(final IProgressMonitor monitor) throws CoreException {
+					ResourcesPlugin.getWorkspace().build(IncrementalProjectBuilder.CLEAN_BUILD, monitor);
+					return Status.OK_STATUS;
+				}
+			};
+			job.setRule(ResourcesPlugin.getWorkspace().getRuleFactory().buildRule());
+			job.schedule();
+		}
+		return ok;
 	}
 
 }
